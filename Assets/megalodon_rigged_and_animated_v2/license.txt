@@ -1,0 +1,11 @@
+Model Information:
+* title:	Megalodon Rigged And Animated V2
+* source:	https://sketchfab.com/3d-models/megalodon-rigged-and-animated-v2-06f2e34999884fb682bce1eacf78c6a1
+* author:	Sealife Fan 3 (https://sketchfab.com/SealifeFan3)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Megalodon Rigged And Animated V2" (https://sketchfab.com/3d-models/megalodon-rigged-and-animated-v2-06f2e34999884fb682bce1eacf78c6a1) by Sealife Fan 3 (https://sketchfab.com/SealifeFan3) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

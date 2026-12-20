@@ -1,0 +1,14 @@
+{
+    "name": "Faylinnstar03.Comattenedergltfast.Editor.Tests",
+    "references": [
+        "Faylinnstar03.Comattenedergltfast.Editor",
+        "Faylinnstar03.Comattenedergltfast"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

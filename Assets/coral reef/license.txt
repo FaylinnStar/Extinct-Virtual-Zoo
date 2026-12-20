@@ -1,0 +1,11 @@
+Model Information:
+* title:	Coral covered rock at Sur Ridge, Monterey Bay.
+* source:	https://sketchfab.com/3d-models/coral-covered-rock-at-sur-ridge-monterey-bay-31b2cad34ff24b2f87dd52867caf789a
+* author:	MBARI (https://sketchfab.com/mbari)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Coral covered rock at Sur Ridge, Monterey Bay." (https://sketchfab.com/3d-models/coral-covered-rock-at-sur-ridge-monterey-bay-31b2cad34ff24b2f87dd52867caf789a) by MBARI (https://sketchfab.com/mbari) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

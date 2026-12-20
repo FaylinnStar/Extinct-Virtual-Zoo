@@ -1,0 +1,11 @@
+Model Information:
+* title:	Rigged Trex Model
+* source:	https://sketchfab.com/3d-models/rigged-trex-model-c381b075fffb4861978d2d6951dc3e11
+* author:	shahramanum78 (https://sketchfab.com/shahramanum78)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Rigged Trex Model" (https://sketchfab.com/3d-models/rigged-trex-model-c381b075fffb4861978d2d6951dc3e11) by shahramanum78 (https://sketchfab.com/shahramanum78) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

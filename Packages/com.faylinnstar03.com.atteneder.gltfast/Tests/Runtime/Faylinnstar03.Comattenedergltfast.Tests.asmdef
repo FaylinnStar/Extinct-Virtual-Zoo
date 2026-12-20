@@ -1,0 +1,11 @@
+{
+    "name": "Faylinnstar03.Comattenedergltfast.Tests",
+    "references": [
+        "Faylinnstar03.Comattenedergltfast"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

@@ -1,0 +1,10 @@
+{
+    "name": "Faylinnstar03.Comattenedergltfast.Editor",
+    "references": [
+      "Faylinnstar03.Comattenedergltfast"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
